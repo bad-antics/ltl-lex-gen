@@ -1,0 +1,10 @@
+// examples/demo.ltl — runnable demo for ltl_lex_gen
+
+import std::io
+use ltl_lex_gen as lib
+
+fn main() {
+    io::println("ltl_lex_gen demo starting...")
+    let result = lib::main() |> io::inspect()
+    io::println("demo complete")
+}
